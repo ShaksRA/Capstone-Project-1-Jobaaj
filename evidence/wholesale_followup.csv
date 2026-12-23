@@ -1,0 +1,34 @@
+request_id,urgent,text,price_list_item,unit_price,note
+R001,yes,"We run a cafe and want to buy the chilli jam in bulk. Urgent, please.",,,item not on price list
+R004,no,Can we become a reseller of your chilli jam?,,,item not on price list
+R007,yes,"We run a cafe and want to buy the almond butter in bulk. Urgent, please.",,,item not on price list
+R008,yes,"Do you offer a trade price for the olive oil? Urgent, please.",,,item not on price list
+R011,no,We run a cafe and want to buy the olive oil in bulk.,,,item not on price list
+R020,no,We run a cafe and want to buy the chilli jam in bulk.,,,item not on price list
+R021,yes,Can we become a reseller of your herbal tea? Please answer today.,Tea 250g,180,closest match - confirm product
+R035,no,Can we become a reseller of your herbal tea?,Tea 250g,180,closest match - confirm product
+R037,no,Do you offer a trade price for the herbal tea?,Tea 250g,180,closest match - confirm product
+R038,yes,"Do you offer a trade price for the olive oil? Urgent, please.",,,item not on price list
+R039,no,We run a cafe and want to buy the herbal tea in bulk.,Tea 250g,180,closest match - confirm product
+R040,no,Do you offer a trade price for the olive oil?,,,item not on price list
+R046,no,Can we become a reseller of your rye crackers?,,,item not on price list
+R047,yes,We run a cafe and want to buy the herbal tea in bulk. I need it today.,Tea 250g,180,closest match - confirm product
+R049,no,Do you offer a trade price for the chilli jam?,,,item not on price list
+R050,no,Can we become a reseller of your olive oil?,,,item not on price list
+R051,no,Do you offer a trade price for the oat granola?,,,item not on price list
+R052,no,Do you offer a trade price for the herbal tea?,Tea 250g,180,closest match - confirm product
+R057,no,Can we become a reseller of your olive oil?,,,item not on price list
+R059,no,Can we become a reseller of your rye crackers?,,,item not on price list
+R062,no,Do you offer a trade price for the olive oil?,,,item not on price list
+R066,no,Do you offer a trade price for the olive oil?,,,item not on price list
+R075,no,Do you offer a trade price for the oat granola?,,,item not on price list
+R078,yes,Do you offer a trade price for the herbal tea? Please answer today.,Tea 250g,180,closest match - confirm product
+R090,no,Do you offer a trade price for the herbal tea?,Tea 250g,180,closest match - confirm product
+R093,yes,We run a cafe and want to buy the almond butter in bulk. This is urgent.,,,item not on price list
+R095,no,Can we become a reseller of your rye crackers?,,,item not on price list
+R096,no,Can we become a reseller of your herbal tea?,Tea 250g,180,closest match - confirm product
+R100,no,We run a cafe and want to buy the almond butter in bulk.,,,item not on price list
+R109,no,We run a cafe and want to buy the rye crackers in bulk.,,,item not on price list
+R115,no,We run a cafe and want to buy the olive oil in bulk.,,,item not on price list
+R116,no,Can we become a reseller of your olive oil?,,,item not on price list
+R124,no,We run a cafe and want to buy the almond butter in bulk.,,,item not on price list

@@ -1,0 +1,11 @@
+request_id,text,MY category (fill in before looking at output.csv),MY urgent,matches output.csv? (Y/N)
+R014,I want to return order 9031. I need it today.,Return or refund,yes,Y
+R016,Is the almond butter gluten free?,Product question,no,Y
+R029,My order 8965 has not arrived yet.,Order status,no,Y
+R041,My order 9856 has not arrived yet.,Order status,no,Y
+R065,Can you check the delivery of order 6871?,Order status,no,Y
+R066,Do you offer a trade price for the olive oil?,Wholesale,no,Y
+R083,How do I send back the olive oil?,Return or refund,no,Y
+R111,My order 9116 has not arrived yet.,Order status,no,Y
+R114,Where is my order 1337?,Order status,no,Y
+R122,My order 9504 has not arrived yet. Please answer today.,Order status,yes,Y

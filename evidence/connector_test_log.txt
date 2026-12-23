@@ -1,0 +1,7 @@
+connected folder: /home/claude/C1/Sample_Connector_Folder (read-only)
+files read: README.txt, customer_note_1.txt, customer_note_2.txt, price_list.csv
+price_list.csv: 3 items -> Tea 250g=180; Honey 500g=320; Almonds 1kg=780
+note customer_note_1.txt: Customer asked if wholesale prices apply from 20 units.
+note customer_note_2.txt: Customer asked for an invoice copy for order 5603.
+  order 5603 appears in requests.csv rows: none
+wholesale rows looked up: 33; with a price-list match: 9
