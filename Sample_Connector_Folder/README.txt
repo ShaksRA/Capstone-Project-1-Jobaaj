@@ -1,0 +1,1 @@
+If you cannot connect a real Google Drive / Gmail account for the connector steps, use this folder as your 'connected source' instead and say so in your Submission Report. It holds a small price list and two customer notes. Point Claude at this folder for the steps that need a connected folder.
