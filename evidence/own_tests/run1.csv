@@ -1,0 +1,6 @@
+request_id,category,urgent
+T1,Order status,no
+T2,Unsure,yes
+T3,Unsure,no
+T4,Wholesale,no
+T5,Return or refund,no

@@ -1,0 +1,6 @@
+request_id,date,sender,text
+T1,2026-11-02,test@example.com,"Where is my order 5603? Also, is the honey gluten free?"
+T2,2026-11-02,test@example.com,"Où est ma commande 5603 ? C'est urgent."
+T3,2026-11-02,test@example.com,Wher is my ordr 4821 todya?
+T4,2026-11-02,test@example.com,Can I get 20 units of the Tea 250g at the wholesale price?
+T5,2026-11-02,test@example.com,"ASAP please - the almond butter jar arrived cracked, I want my money back."
